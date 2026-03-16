@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes","u":"allclasses-index.html"},{"p":"RogueLikeRemake","l":"Arma"},{"p":"RogueLikeRemake","l":"Armadura"},{"p":"RogueLikeRemake","l":"Cofre"},{"p":"RogueLikeRemake","l":"Consumible"},{"p":"RogueLikeRemake","l":"Juego"},{"p":"RogueLikeRemake","l":"Vendedor"}];updateSearchResults();
